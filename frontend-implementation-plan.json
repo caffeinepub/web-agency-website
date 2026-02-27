@@ -1,0 +1,187 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Rebrand with #F52000 accent and premium modern visual polish",
+  "requirements": [
+    {
+      "id": "REQ-11",
+      "summary": "Replace all gold/yellow accent colors with #F52000 red across CSS custom properties, Tailwind config, and component styles",
+      "acceptanceCriteria": [
+        "All CTA buttons, 'Get Started' and similar primary actions render with an #F52000 background or border.",
+        "Navbar active links and hover underlines use #F52000.",
+        "Service card hover accents, project card overlays, and stat counter highlights all display #F52000.",
+        "Gold/yellow color tokens are fully replaced; no stale gold color values remain visible.",
+        "Dark backgrounds remain near-black; #F52000 is used as the sole accent, not a background fill."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Replace all gold/yellow OKLCH custom properties with #F52000-based equivalents. Update --gold, --gold-light, --gold-dark, and any gradient or glow color definitions to use #F52000 (convert to OKLCH: oklch(0.58 0.25 27)). Remove gold color references entirely and establish --accent, --accent-light, --accent-dark using #F52000 as the base. Update gradient utility classes (.gradient-gold, .glow-gold, etc.) to use the new red accent."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Replace the gold color token in the theme.extend.colors section with a new 'accent' token set to #F52000. Remove 'gold', 'gold-light', 'gold-dark' entries. Update any gradient color stops or shadow color definitions that reference gold to use the new accent color. Ensure all Tailwind utilities (bg-gold, text-gold, border-gold, etc.) now resolve to #F52000."
+        },
+        {
+          "path": "frontend/src/components/Navbar.tsx",
+          "operation": "modify",
+          "description": "Update active link underlines and hover states to use #F52000 instead of gold. Change the 'Get Started' CTA button background from gold to #F52000 (bg-accent or equivalent). Update focus ring colors to use #F52000. Ensure mobile menu link active states also use the new accent color."
+        },
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "modify",
+          "description": "Replace gold gradient references in decorative orbs and glow effects with #F52000. Update CTA button backgrounds and hover states to use #F52000. Change particle connection line colors or accent glows from gold to the new red accent. Ensure gradient overlays subtly incorporate #F52000 as a deep accent tint."
+        },
+        {
+          "path": "frontend/src/components/Services.tsx",
+          "operation": "modify",
+          "description": "Update service card hover accents (borders, icon highlights, glow effects) to use #F52000 instead of gold. Change icon container backgrounds or borders from gold to the new accent color. Ensure card hover transitions display #F52000 consistently."
+        },
+        {
+          "path": "frontend/src/components/Projects.tsx",
+          "operation": "modify",
+          "description": "Replace gold category tab active states and underlines with #F52000. Update project card hover overlays, borders, and accent highlights to use the new red accent. Change the 'View Details' button or card interaction states from gold to #F52000."
+        },
+        {
+          "path": "frontend/src/components/About.tsx",
+          "operation": "modify",
+          "description": "Update stat counter highlights, animated number colors, or decorative accents from gold to #F52000. Change eyebrow labels or section accent elements to use the new accent color."
+        },
+        {
+          "path": "frontend/src/components/Team.tsx",
+          "operation": "modify",
+          "description": "Replace gold hover borders, social icon highlights, or card accents with #F52000. Update any decorative elements or focus states to use the new accent color."
+        },
+        {
+          "path": "frontend/src/components/Contact.tsx",
+          "operation": "modify",
+          "description": "Update form focus states, input border highlights, and submit button backgrounds from gold to #F52000. Change any icon accents or success state colors to use the new accent."
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Replace gold link hover states, social icon highlights, and decorative accents with #F52000. Update any divider or accent colors to use the new red accent."
+        },
+        {
+          "path": "frontend/src/components/ProjectModal.tsx",
+          "operation": "modify",
+          "description": "Update modal border accents, close button hover states, and any decorative highlights from gold to #F52000. Ensure technology tag accents use the new accent color."
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Elevate visual quality with tighter typography hierarchy, refined spacing, polished glassmorphism cards, premium gradients, and consistent section headers",
+      "acceptanceCriteria": [
+        "Typography hierarchy is visually distinct and consistent across all sections.",
+        "Cards across services, projects, and team sections share a unified glass card style.",
+        "Section headers all follow the eyebrow + bold heading + subtext pattern with #F52000 eyebrow labels.",
+        "Hero gradient incorporates a subtle #F52000 glow or tint.",
+        "Navbar glass effect is clean and minimal."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Increase font-weight contrast for headings (use font-bold or font-extrabold for h1/h2). Tighten letter-spacing on display headings (tracking-tighter). Refine glassmorphism utility classes to use consistent backdrop-blur-md with 1px semi-transparent borders (border-white/10 or border-accent/20) and subtle inner glow (box-shadow inset). Add utility classes for premium gradient overlays incorporating #F52000. Ensure section padding utilities provide generous, consistent whitespace."
+        },
+        {
+          "path": "frontend/src/components/Navbar.tsx",
+          "operation": "modify",
+          "description": "Refine the glass effect to use a clean backdrop-blur-md with a thin bottom border (border-b border-white/10) instead of a heavy shadow. Ensure the navbar feels sharp and minimal. Update typography to match the new hierarchy (font-medium for links, font-semibold for CTA)."
+        },
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "modify",
+          "description": "Update gradient overlays to feel premium and intentional, subtly incorporating #F52000 as a deep accent glow. Tighten heading letter-spacing (tracking-tight or tracking-tighter). Increase font-weight for the main headline (font-extrabold or font-black). Ensure consistent typographic hierarchy with Syne for headings and Inter for body text. Add an eyebrow label in #F52000 uppercase small-caps if not present."
+        },
+        {
+          "path": "frontend/src/components/About.tsx",
+          "operation": "modify",
+          "description": "Apply consistent section header pattern: eyebrow label in #F52000 uppercase small-caps, large bold heading in white (font-bold text-4xl or text-5xl), and a short descriptive subtext in muted grey (text-gray-400). Refine spacing with generous section padding. Ensure stat cards use the unified glass card style (backdrop-blur, 1px border, subtle inner glow)."
+        },
+        {
+          "path": "frontend/src/components/Services.tsx",
+          "operation": "modify",
+          "description": "Apply consistent section header pattern: eyebrow label in #F52000 uppercase small-caps, large bold heading, muted subtext. Ensure all service cards use the unified glass card style (backdrop-blur-md, border-white/10 or border-accent/10, subtle inner glow). Refine spacing so the layout breathes without feeling sparse. Update typography hierarchy (font-semibold for card titles, font-normal for descriptions)."
+        },
+        {
+          "path": "frontend/src/components/Projects.tsx",
+          "operation": "modify",
+          "description": "Apply consistent section header pattern with #F52000 eyebrow label. Ensure project cards use the unified glass card style. Refine spacing and typography hierarchy (font-bold for project titles, font-medium for category labels). Update gradient overlays to feel premium and intentional."
+        },
+        {
+          "path": "frontend/src/components/Team.tsx",
+          "operation": "modify",
+          "description": "Apply consistent section header pattern with #F52000 eyebrow label. Ensure team cards use the unified glass card style (backdrop-blur, 1px border, subtle glow). Refine typography hierarchy (font-semibold for names, font-normal for roles/bios). Update spacing for consistent section padding."
+        },
+        {
+          "path": "frontend/src/components/Contact.tsx",
+          "operation": "modify",
+          "description": "Apply consistent section header pattern with #F52000 eyebrow label. Refine form input styling with glassmorphism (backdrop-blur, subtle borders). Ensure typography hierarchy is consistent (font-medium for labels, font-normal for inputs). Update spacing for generous section padding."
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Upgrade all animations to be smooth and modern with cubic-bezier easing, staggered scroll reveals, polished hover transitions, and prefers-reduced-motion support",
+      "acceptanceCriteria": [
+        "No animation appears jerky or linear; all use appropriate easing curves.",
+        "Staggered scroll-reveal animations on multi-item grids have consistent, smooth delays.",
+        "Hover states on buttons and cards transition in ≤200ms with smooth easing.",
+        "Hero entrance sequence is visually polished with sequenced fade-in delays.",
+        "ProjectModal open/close uses a smooth scale + opacity animation.",
+        "A prefers-reduced-motion media query disables or minimizes animations for accessibility."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Replace linear transitions with cubic-bezier easing curves (e.g., ease-out, cubic-bezier(0.34, 1.56, 0.64, 1) for spring-like effects). Update scroll-reveal animation classes to use translateY + opacity with smooth easing (transition: all 0.6s cubic-bezier(0.22, 1, 0.36, 1)). Add staggered delay utility classes (delay-100, delay-200, delay-300) for multi-item grids. Ensure all hover transitions are ≤200ms with smooth easing. Add a @media (prefers-reduced-motion: reduce) block that disables or minimizes all animations."
+        },
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "modify",
+          "description": "Polish the hero entrance animation sequence with sequenced fade-in delays. Apply smooth translateY + opacity transitions to the headline (delay-0), subheadline (delay-150), and CTA (delay-300) using cubic-bezier easing. Ensure the particle canvas animates fluidly without jank (optimize requestAnimationFrame usage if needed). Update decorative orb animations to use smooth easing."
+        },
+        {
+          "path": "frontend/src/components/Services.tsx",
+          "operation": "modify",
+          "description": "Apply staggered scroll-reveal animations to service cards with consistent delay increments (80–120ms per card, e.g., delay-0, delay-100, delay-200). Use translateY + opacity fade-in with cubic-bezier easing. Ensure hover transitions on cards are instant-feeling (150–200ms) with smooth easing. Verify no layout shift or overflow occurs during animation."
+        },
+        {
+          "path": "frontend/src/components/Projects.tsx",
+          "operation": "modify",
+          "description": "Apply staggered scroll-reveal animations to project cards with consistent delay increments. Ensure hover transitions are smooth and ≤200ms. Update category tab transitions to use smooth easing. Verify no layout shift during animation."
+        },
+        {
+          "path": "frontend/src/components/About.tsx",
+          "operation": "modify",
+          "description": "Refine scroll-reveal animations on stat counters with staggered delays and smooth translateY + opacity transitions. Ensure counter animation easing feels polished. Update any text animations to use cubic-bezier easing."
+        },
+        {
+          "path": "frontend/src/components/Team.tsx",
+          "operation": "modify",
+          "description": "Apply staggered scroll-reveal animations to team cards with consistent delay increments (80–120ms per card). Ensure hover transitions are smooth and ≤200ms. Verify no layout shift during animation."
+        },
+        {
+          "path": "frontend/src/components/ProjectModal.tsx",
+          "operation": "modify",
+          "description": "Update modal open/close animation to use smooth scale + opacity transitions with cubic-bezier easing (e.g., transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1)). Ensure the modal scales from 0.95 to 1.0 on open and animates to 0.95 + opacity 0 on close. Verify no layout shift or overflow occurs."
+        },
+        {
+          "path": "frontend/src/components/Navbar.tsx",
+          "operation": "modify",
+          "description": "Ensure navbar scroll-aware styling transitions smoothly (backdrop-blur, background opacity) with cubic-bezier easing. Update mobile menu open/close animations to use smooth transitions. Ensure link hover underlines animate smoothly (≤200ms)."
+        },
+        {
+          "path": "frontend/src/components/Contact.tsx",
+          "operation": "modify",
+          "description": "Update form input focus transitions to be smooth (≤200ms) with cubic-bezier easing. Ensure submit button hover and loading states transition smoothly. Update success confirmation animation to use smooth fade-in."
+        }
+      ]
+    }
+  ]
+}

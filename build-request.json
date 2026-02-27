@@ -1,0 +1,87 @@
+{
+  "kind": "build_request",
+  "title": "Rebrand with #F52000 accent and premium modern visual polish",
+  "projectName": "VTech Software Solutions",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-11",
+      "text": "Replace the current accent/brand color across the entire site with #F52000 (red). Update all CSS custom properties, Tailwind config tokens, gradient definitions, glow effects, and any hardcoded color values so that every interactive element (buttons, CTAs, active nav links, hover states, underlines, icon highlights, card accents, focus rings) consistently uses #F52000 or a tint/shade derived from it. Remove all gold/warm-yellow accent references and replace them with #F52000-based equivalents.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "use this color as a brand color: #F52000"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All CTA buttons, 'Get Started' and similar primary actions render with an #F52000 background or border.",
+        "Navbar active links and hover underlines use #F52000.",
+        "Service card hover accents, project card overlays, and stat counter highlights all display #F52000.",
+        "Gold/yellow color tokens are fully replaced; no stale gold color values remain visible.",
+        "Dark backgrounds remain near-black; #F52000 is used as the sole accent, not a background fill."
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Elevate the overall visual quality to feel more professional, sleek, and modern. Apply the following holistic design improvements across all sections: (1) Tighten typography — increase font-weight contrast between headings and body text, use tighter letter-spacing on display headings, and ensure consistent typographic hierarchy with Syne for headings and Inter for body. (2) Refine spacing — apply generous, consistent section padding and whitespace so the layout breathes without feeling sparse. (3) Polish glassmorphism cards — ensure all cards (services, projects, team) use a consistent subtle backdrop-blur with a barely-visible border (1px, semi-transparent white or red-tinted) and a soft inner glow. (4) Update gradient overlays and background textures to feel premium and intentional — hero section gradient should subtly incorporate #F52000 as a deep accent. (5) Ensure the navbar glass effect is sharp and modern with a clean backdrop-blur + thin bottom border rather than a heavy shadow. (6) All section headers should follow a consistent pattern: eyebrow label in #F52000 uppercase small-caps, large bold heading in white, and a short descriptive subtext in muted grey.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "make it look more professional standard more sleek modern",
+          "it must feel smooth and sleek modern"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Typography hierarchy is visually distinct and consistent across all sections.",
+        "Cards across services, projects, and team sections share a unified glass card style.",
+        "Section headers all follow the eyebrow + bold heading + subtext pattern with #F52000 eyebrow labels.",
+        "Hero gradient incorporates a subtle #F52000 glow or tint.",
+        "Navbar glass effect is clean and minimal."
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "text": "Audit and upgrade all animations site-wide to be smooth, clean, and modern. Specifically: (1) Replace any abrupt or janky transitions with CSS cubic-bezier easing curves (e.g., ease-out or custom spring-like curves). (2) Scroll-reveal animations on About stats, Services cards, Team cards, and Projects cards must stagger smoothly with a consistent delay increment (e.g., 80–120ms per item) and use a subtle translateY + opacity fade-in. (3) Hover transitions on all cards and buttons must be instant-feeling (150–200ms) and smooth. (4) The hero entrance animation (fade-in + slide-up for headline, subheadline, CTA) must feel polished with sequenced delays. (5) The particle canvas background in the Hero must animate fluidly without jank. (6) Page-level transitions and modal open/close animations must use smooth scale + opacity transitions. (7) Ensure no animation causes layout shift or overflow. (8) All animated elements must respect prefers-reduced-motion.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "make sure the animations are smooth clean sleek modern attractive ok it must feel smooth and sleek modern"
+        ]
+      },
+      "acceptanceCriteria": [
+        "No animation appears jerky or linear; all use appropriate easing curves.",
+        "Staggered scroll-reveal animations on multi-item grids have consistent, smooth delays.",
+        "Hover states on buttons and cards transition in ≤200ms with smooth easing.",
+        "Hero entrance sequence is visually polished with sequenced fade-in delays.",
+        "ProjectModal open/close uses a smooth scale + opacity animation.",
+        "A prefers-reduced-motion media query disables or minimizes animations for accessibility."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not change the backend — main.mo remains empty and untouched.",
+    "Do not modify files in frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, or frontend/src/components/ui.",
+    "Dark-mode-first theme must be preserved; do not introduce a light mode.",
+    "#F52000 must be used as accent only — never as a full-section background fill."
+  ],
+  "nonGoals": [
+    "Adding new sections or page content.",
+    "Changing the site's copy, agency name, or team/project data.",
+    "Implementing authentication or backend functionality.",
+    "Introducing new third-party animation libraries (use CSS transitions and existing IntersectionObserver patterns).",
+    "Changing the overall layout structure or section order."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

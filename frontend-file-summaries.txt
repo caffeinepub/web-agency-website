@@ -1,0 +1,17 @@
+{
+  "frontend/src/index.css": "Global dark-mode-first design system with #F52000 (oklch(0.58 0.25 27)) as the sole accent color, replacing all gold tokens; includes glassmorphism utilities, smooth cubic-bezier animation classes, scroll-reveal transitions, stagger delays, modal animations, and prefers-reduced-motion support.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with Syne/Inter fonts, #F52000-based accent color palette (accent/accent-light/accent-dark), surface colors, accent box-shadow utilities, gradient definitions, and smooth cubic-bezier animation keyframes.",
+  "frontend/src/hooks/useSmoothScroll.ts": "Custom hook that returns a scrollTo function for smooth-scrolling to any section by ID, accounting for the sticky navbar height offset.",
+  "frontend/src/hooks/useScrollReveal.ts": "Custom hook using IntersectionObserver to add a 'visible' class to .reveal elements within a section when it enters the viewport, triggering CSS transition animations.",
+  "frontend/src/components/Navbar.tsx": "Sticky glass navbar with #F52000 accent active indicators and CTA button; correctly destructures `{ scrollTo }` from `useSmoothScroll()`, with scroll-aware backdrop-blur, active section tracking, and animated mobile drawer.",
+  "frontend/src/components/Hero.tsx": "Full-viewport hero with #F52000 particle canvas, sequenced fade-up entrance animations, gradient-text headline, and accent-styled CTAs; correctly destructures `{ scrollTo }` from `useSmoothScroll()`.",
+  "frontend/src/components/About.tsx": "About section with consistent eyebrow+heading+subtext pattern using #F52000 eyebrow labels, animated stat counters with ease-out cubic easing, unified glass cards for mission/vision/stats, and staggered scroll-reveal animations.",
+  "frontend/src/components/Services.tsx": "Services grid with #F52000 eyebrow label, unified glass cards featuring accent icon containers, hover accent line reveals, tag badges, and staggered scroll-reveal animations with 90ms increments.",
+  "frontend/src/components/Projects.tsx": "Portfolio section with #F52000 category filter tabs, glass project cards with hover scale/overlay effects, accent-styled \"View Details\" CTA, and staggered scroll-reveal animations.",
+  "frontend/src/components/ProjectModal.tsx": "Full-screen modal with smooth scale+opacity modalIn/modalOut CSS animations, #F52000 accent close button hover, technology tag badges, and blurred backdrop overlay.",
+  "frontend/src/components/Team.tsx": "Team grid with #F52000 eyebrow label, unified glass cards, hover-reveal social links that transition to accent color, and staggered 100ms scroll-reveal animations.",
+  "frontend/src/components/Contact.tsx": "Two-column contact section with #F52000 eyebrow label, glassmorphism form inputs with accent focus rings, accent submit button with loading spinner, and smooth scale-in success confirmation.",
+  "frontend/src/components/Footer.tsx": "Multi-column footer with #F52000 accent branding, hover states, social icons, section dividers, and caffeine.ai attribution; correctly destructures `{ scrollTo }` from `useSmoothScroll()`.",
+  "frontend/src/App.tsx": "Root application component rendering all page sections in order within a dark background container.",
+  "frontend/index.html": "HTML entry point with updated page title, SEO meta description, and Google Fonts preconnect/stylesheet links for Syne and Inter fonts."
+}

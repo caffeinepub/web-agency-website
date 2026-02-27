@@ -1,0 +1,185 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Premium Next.js web agency website with fully responsive, client-side design. Includes homepage, about section, our team, services, projects, and contact page. Features smooth scrolling, animations, and a sleek modern aesthetic. Brand color is #F52000 (red). Design must feel professional, sleek, and modern with smooth clean animations.",
+  "architectural_notes": [
+    "All components must be client-side (use 'use client' directive in Next.js)",
+    "Use Next.js as the framework with modern sleek premium styling",
+    "Implement smooth scrolling and entrance animations (e.g., framer-motion or CSS transitions)",
+    "Primary brand color is #F52000 (red); use consistently across accents, CTAs, and highlights"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-full-page-scrolling-homepage-hero-section-with-a-bold-headline-subheadline-and-a-cta-button-include-a-smooth-entrance-animation-fade-in-slide-up-and-a-subtle-animated-background-gradient-or-particle-style-the-hero-must-be-full-viewport-height-and-fully-responsive",
+      "title": "Create a full-page scrolling homepage hero section with a bold headline, subheadline, and a CTA button. Include a smooth entrance animation (fade-in + slide-up) and a subtle animated background (gradient or particle-style). The hero must be full-viewport-height and fully responsive.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-section-with-a-compelling-agency-story-mission-statement-and-key-stats-e-g-years-of-experience-projects-delivered-clients-served-add-scroll-triggered-fade-in-animations-for-each-element",
+      "title": "Create an About section with a compelling agency story, mission statement, and key stats (e.g., years of experience, projects delivered, clients served). Add scroll-triggered fade-in animations for each element.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-our-team-section-displaying-team-member-cards-with-photo-placeholder-name-role-and-social-links-cards-should-animate-in-with-staggered-scroll-triggered-effects",
+      "title": "Create an Our Team section displaying team member cards with photo placeholder, name, role, and social links. Cards should animate in with staggered scroll-triggered effects.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-services-section-listing-the-agency-s-core-offerings-e-g-web-design-brand-strategy-digital-marketing-development-seo-ux-ui-each-service-should-have-an-icon-title-and-short-description-include-hover-effects-and-scroll-animations",
+      "title": "Create a Services section listing the agency's core offerings (e.g., Web Design, Brand Strategy, Digital Marketing, Development, SEO, UX/UI). Each service should have an icon, title, and short description. Include hover effects and scroll animations.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-projects-portfolio-section-showcasing-featured-work-in-a-masonry-or-card-grid-layout-each-project-card-should-show-a-cover-image-project-title-and-category-tag-clicking-a-card-should-expand-or-reveal-more-detail-modal-or-expand-in-place-add-smooth-hover-and-scroll-animations",
+      "title": "Create a Projects / Portfolio section showcasing featured work in a masonry or card-grid layout. Each project card should show a cover image, project title, and category tag. Clicking a card should expand or reveal more detail (modal or expand-in-place). Add smooth hover and scroll animations.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-contact-page-section-with-a-fully-functional-client-side-contact-form-name-email-subject-message-fields-with-form-validation-and-a-success-error-state-include-the-agency-s-mock-address-email-and-phone-add-subtle-entrance-animations",
+      "title": "Create a Contact page/section with a fully functional client-side contact form (name, email, subject, message fields) with form validation and a success/error state. Include the agency's mock address, email, and phone. Add subtle entrance animations.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-sticky-navigation-bar-with-the-agency-logo-name-smooth-scroll-links-to-all-sections-home-about-team-services-projects-contact-and-a-mobile-hamburger-menu-with-animated-drawer-the-navbar-should-change-style-e-g-add-backdrop-blur-shadow-on-scroll",
+      "title": "Implement a sticky navigation bar with the agency logo/name, smooth-scroll links to all sections (Home, About, Team, Services, Projects, Contact), and a mobile hamburger menu with animated drawer. The navbar should change style (e.g., add backdrop blur + shadow) on scroll.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-footer-with-the-agency-logo-quick-navigation-links-social-media-icons-and-a-copyright-notice-keep-it-minimal-and-typographically-clean",
+      "title": "Create a footer with the agency logo, quick navigation links, social media icons, and a copyright notice. Keep it minimal and typographically clean.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-premium-dark-mode-first-visual-theme-across-the-entire-site-use-a-near-black-base-0a0a0a-or-similar-with-a-bold-accent-color-e-g-electric-white-or-a-warm-gold-sharp-sans-serif-typography-e-g-inter-or-syne-generous-whitespace-and-glass-morphism-or-subtle-gradient-card-effects-enforce-this-design-language-consistently-across-all-sections",
+      "title": "Apply a premium, dark-mode-first visual theme across the entire site. Use a near-black base (#0a0a0a or similar), with a bold accent color (e.g., electric white or a warm gold), sharp sans-serif typography (e.g., Inter or Syne), generous whitespace, and glass-morphism or subtle gradient card effects. Enforce this design language consistently across all sections.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-the-generated-static-image-assets-hero-background-project-cover-images-team-photo-placeholders-from-frontend-public-assets-generated-throughout-the-site",
+      "title": "Render the generated static image assets (hero background, project cover images, team photo placeholders) from frontend/public/assets/generated throughout the site.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-current-accent-brand-color-across-the-entire-site-with-f52000-red-update-all-css-custom-properties-tailwind-config-tokens-gradient-definitions-glow-effects-and-any-hardcoded-color-values-so-that-every-interactive-element-buttons-ctas-active-nav-links-hover-states-underlines-icon-highlights-card-accents-focus-rings-consistently-uses-f52000-or-a-tint-shade-derived-from-it-remove-all-gold-warm-yellow-accent-references-and-replace-them-with-f52000-based-equivalents",
+      "title": "Replace the current accent/brand color across the entire site with #F52000 (red). Update all CSS custom properties, Tailwind config tokens, gradient definitions, glow effects, and any hardcoded color values so that every interactive element (buttons, CTAs, active nav links, hover states, underlines, icon highlights, card accents, focus rings) consistently uses #F52000 or a tint/shade derived from it. Remove all gold/warm-yellow accent references and replace them with #F52000-based equivalents.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-elevate-the-overall-visual-quality-to-feel-more-professional-sleek-and-modern-apply-the-following-holistic-design-improvements-across-all-sections-1-tighten-typography-increase-font-weight-contrast-between-headings-and-body-text-use-tighter-letter-spacing-on-display-headings-and-ensure-consistent-typographic-hierarchy-with-syne-for-headings-and-inter-for-body-2-refine-spacing-apply-generous-consistent-section-padding-and-whitespace-so-the-layout-breathes-without-feeling-sparse-3-polish-glassmorphism-cards-ensure-all-cards-services-projects-team-use-a-consistent-subtle-backdrop-blur-with-a-barely-visible-border-1px-semi-transparent-white-or-red-tinted-and-a-soft-inner-glow-4-update-gradient-overlays-and-background-textures-to-feel-premium-and-intentional-hero-section-gradient-should-subtly-incorporate-f52000-as-a-deep-accent-5-ensure-the-navbar-glass-effect-is-sharp-and-modern-with-a-clean-backdrop-blur-thin-bottom-border-rather-than-a-heavy-shadow-6-all-section-headers-should-follow-a-consistent-pattern-eyebrow-label-in-f52000-uppercase-small-caps-large-bold-heading-in-white-and-a-short-descriptive-subtext-in-muted-grey",
+      "title": "Elevate the overall visual quality to feel more professional, sleek, and modern. Apply the following holistic design improvements across all sections: (1) Tighten typography — increase font-weight contrast between headings and body text, use tighter letter-spacing on display headings, and ensure consistent typographic hierarchy with Syne for headings and Inter for body. (2) Refine spacing — apply generous, consistent section padding and whitespace so the layout breathes without feeling sparse. (3) Polish glassmorphism cards — ensure all cards (services, projects, team) use a consistent subtle backdrop-blur with a barely-visible border (1px, semi-transparent white or red-tinted) and a soft inner glow. (4) Update gradient overlays and background textures to feel premium and intentional — hero section gradient should subtly incorporate #F52000 as a deep accent. (5) Ensure the navbar glass effect is sharp and modern with a clean backdrop-blur + thin bottom border rather than a heavy shadow. (6) All section headers should follow a consistent pattern: eyebrow label in #F52000 uppercase small-caps, large bold heading in white, and a short descriptive subtext in muted grey.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-audit-and-upgrade-all-animations-site-wide-to-be-smooth-clean-and-modern-specifically-1-replace-any-abrupt-or-janky-transitions-with-css-cubic-bezier-easing-curves-e-g-ease-out-or-custom-spring-like-curves-2-scroll-reveal-animations-on-about-stats-services-cards-team-cards-and-projects-cards-must-stagger-smoothly-with-a-consistent-delay-increment-e-g-80-120ms-per-item-and-use-a-subtle-translatey-opacity-fade-in-3-hover-transitions-on-all-cards-and-buttons-must-be-instant-feeling-150-200ms-and-smooth-4-the-hero-entrance-animation-fade-in-slide-up-for-headline-subheadline-cta-must-feel-polished-with-sequenced-delays-5-the-particle-canvas-background-in-the-hero-must-animate-fluidly-without-jank-6-page-level-transitions-and-modal-open-close-animations-must-use-smooth-scale-opacity-transitions-7-ensure-no-animation-causes-layout-shift-or-overflow-8-all-animated-elements-must-respect-prefers-reduced-motion",
+      "title": "Audit and upgrade all animations site-wide to be smooth, clean, and modern. Specifically: (1) Replace any abrupt or janky transitions with CSS cubic-bezier easing curves (e.g., ease-out or custom spring-like curves). (2) Scroll-reveal animations on About stats, Services cards, Team cards, and Projects cards must stagger smoothly with a consistent delay increment (e.g., 80–120ms per item) and use a subtle translateY + opacity fade-in. (3) Hover transitions on all cards and buttons must be instant-feeling (150–200ms) and smooth. (4) The hero entrance animation (fade-in + slide-up for headline, subheadline, CTA) must feel polished with sequenced delays. (5) The particle canvas background in the Hero must animate fluidly without jank. (6) Page-level transitions and modal open/close animations must use smooth scale + opacity transitions. (7) Ensure no animation causes layout shift or overflow. (8) All animated elements must respect prefers-reduced-motion.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Homepage with hero section and premium design",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "About section",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Our Team section",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Services page/section",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Projects/Portfolio page",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Contact page",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Smooth scrolling and animations throughout",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Fully responsive layout for all screen sizes",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Rebrand site with #F52000 as primary brand color throughout all sections",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Polish design to feel more professional, sleek, and modern with smooth clean attractive animations",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Web Agency Website",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

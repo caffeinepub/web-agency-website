@@ -1,0 +1,84 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-replace-the-current-accent-brand-color-across-the-entire-site-with-f52000-red-update-all-css-custom-properties-tailwind-config-tokens-gradient-definitions-glow-effects-and-any-hardcoded-color-values-so-that-every-interactive-element-buttons-ctas-active-nav-links-hover-states-underlines-icon-highlights-card-accents-focus-rings-consistently-uses-f52000-or-a-tint-shade-derived-from-it-remove-all-gold-warm-yellow-accent-references-and-replace-them-with-f52000-based-equivalents",
+      "featureTitle": "Replace the current accent/brand color across the entire site with #F52000 (red). Update all CSS custom properties, Tailwind config tokens, gradient definitions, glow effects, and any hardcoded color values so that every interactive element (buttons, CTAs, active nav links, hover states, underlines, icon highlights, card accents, focus rings) consistently uses #F52000 or a tint/shade derived from it. Remove all gold/warm-yellow accent references and replace them with #F52000-based equivalents.",
+      "files": [
+        "frontend/src/components/About.tsx",
+        "frontend/src/components/Contact.tsx",
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/components/Hero.tsx",
+        "frontend/src/components/Navbar.tsx",
+        "frontend/src/components/ProjectModal.tsx",
+        "frontend/src/components/Projects.tsx",
+        "frontend/src/components/Services.tsx",
+        "frontend/src/components/Team.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-elevate-the-overall-visual-quality-to-feel-more-professional-sleek-and-modern-apply-the-following-holistic-design-improvements-across-all-sections-1-tighten-typography-increase-font-weight-contrast-between-headings-and-body-text-use-tighter-letter-spacing-on-display-headings-and-ensure-consistent-typographic-hierarchy-with-syne-for-headings-and-inter-for-body-2-refine-spacing-apply-generous-consistent-section-padding-and-whitespace-so-the-layout-breathes-without-feeling-sparse-3-polish-glassmorphism-cards-ensure-all-cards-services-projects-team-use-a-consistent-subtle-backdrop-blur-with-a-barely-visible-border-1px-semi-transparent-white-or-red-tinted-and-a-soft-inner-glow-4-update-gradient-overlays-and-background-textures-to-feel-premium-and-intentional-hero-section-gradient-should-subtly-incorporate-f52000-as-a-deep-accent-5-ensure-the-navbar-glass-effect-is-sharp-and-modern-with-a-clean-backdrop-blur-thin-bottom-border-rather-than-a-heavy-shadow-6-all-section-headers-should-follow-a-consistent-pattern-eyebrow-label-in-f52000-uppercase-small-caps-large-bold-heading-in-white-and-a-short-descriptive-subtext-in-muted-grey",
+      "featureTitle": "Elevate the overall visual quality to feel more professional, sleek, and modern. Apply the following holistic design improvements across all sections: (1) Tighten typography — increase font-weight contrast between headings and body text, use tighter letter-spacing on display headings, and ensure consistent typographic hierarchy with Syne for headings and Inter for body. (2) Refine spacing — apply generous, consistent section padding and whitespace so the layout breathes without feeling sparse. (3) Polish glassmorphism cards — ensure all cards (services, projects, team) use a consistent subtle backdrop-blur with a barely-visible border (1px, semi-transparent white or red-tinted) and a soft inner glow. (4) Update gradient overlays and background textures to feel premium and intentional — hero section gradient should subtly incorporate #F52000 as a deep accent. (5) Ensure the navbar glass effect is sharp and modern with a clean backdrop-blur + thin bottom border rather than a heavy shadow. (6) All section headers should follow a consistent pattern: eyebrow label in #F52000 uppercase small-caps, large bold heading in white, and a short descriptive subtext in muted grey.",
+      "files": [
+        "frontend/src/components/About.tsx",
+        "frontend/src/components/Contact.tsx",
+        "frontend/src/components/Hero.tsx",
+        "frontend/src/components/Navbar.tsx",
+        "frontend/src/components/Projects.tsx",
+        "frontend/src/components/Services.tsx",
+        "frontend/src/components/Team.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-audit-and-upgrade-all-animations-site-wide-to-be-smooth-clean-and-modern-specifically-1-replace-any-abrupt-or-janky-transitions-with-css-cubic-bezier-easing-curves-e-g-ease-out-or-custom-spring-like-curves-2-scroll-reveal-animations-on-about-stats-services-cards-team-cards-and-projects-cards-must-stagger-smoothly-with-a-consistent-delay-increment-e-g-80-120ms-per-item-and-use-a-subtle-translatey-opacity-fade-in-3-hover-transitions-on-all-cards-and-buttons-must-be-instant-feeling-150-200ms-and-smooth-4-the-hero-entrance-animation-fade-in-slide-up-for-headline-subheadline-cta-must-feel-polished-with-sequenced-delays-5-the-particle-canvas-background-in-the-hero-must-animate-fluidly-without-jank-6-page-level-transitions-and-modal-open-close-animations-must-use-smooth-scale-opacity-transitions-7-ensure-no-animation-causes-layout-shift-or-overflow-8-all-animated-elements-must-respect-prefers-reduced-motion",
+      "featureTitle": "Audit and upgrade all animations site-wide to be smooth, clean, and modern. Specifically: (1) Replace any abrupt or janky transitions with CSS cubic-bezier easing curves (e.g., ease-out or custom spring-like curves). (2) Scroll-reveal animations on About stats, Services cards, Team cards, and Projects cards must stagger smoothly with a consistent delay increment (e.g., 80–120ms per item) and use a subtle translateY + opacity fade-in. (3) Hover transitions on all cards and buttons must be instant-feeling (150–200ms) and smooth. (4) The hero entrance animation (fade-in + slide-up for headline, subheadline, CTA) must feel polished with sequenced delays. (5) The particle canvas background in the Hero must animate fluidly without jank. (6) Page-level transitions and modal open/close animations must use smooth scale + opacity transitions. (7) Ensure no animation causes layout shift or overflow. (8) All animated elements must respect prefers-reduced-motion.",
+      "files": [
+        "frontend/src/components/About.tsx",
+        "frontend/src/components/Contact.tsx",
+        "frontend/src/components/Hero.tsx",
+        "frontend/src/components/Navbar.tsx",
+        "frontend/src/components/ProjectModal.tsx",
+        "frontend/src/components/Projects.tsx",
+        "frontend/src/components/Services.tsx",
+        "frontend/src/components/Team.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
